@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.card {
+  width: 360px;
+  padding: 25px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card h1 {
+  text-align: center;
+  font-size: 20px;
+  font-family: sans-serif;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.password-box {
+  display: flex;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.password-box input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+}
+
+.password-box button {
+  border: none;
+  background: #00e0ff;
+  padding: 0 15px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.control {
+  margin: 20px 0;
+}
+
+.control label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.control input[type="range"] {
+  width: 100%;
+}
+
+.control span {
+  float: right;
+  margin-top: 5px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.options label {
+  font-size: 14px;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #00e0ff, #00ffa3);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.generate-btn:hover {
+  transform: scale(1.05);
+}
+
+.Toastify__toast {
+  border-radius: 12px !important;
+  font-weight: 500;
+}
+
+.Toastify__progress-bar {
+  background: linear-gradient(90deg, #00e0ff, #00ffa3) !important;
+}
+
